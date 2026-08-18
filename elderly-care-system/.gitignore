@@ -1,0 +1,26 @@
+# ========== 依赖与构建产物 ==========
+node_modules/
+**/target/
+**/target_old_*/
+**/BOOT-INF/
+unpackage/
+dist/
+dist_bak_*/
+build/
+dist_*/
+
+# ========== 运行时/日志/临时 ==========
+**/*.log
+**/*.tmp
+**/*.bak
+backend.log
+launcher_test.tmp
+
+# ========== 上传文件（运行时数据，不入库） ==========
+**/uploads/
+
+# ========== 系统/IDE ==========
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
