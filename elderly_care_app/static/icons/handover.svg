@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35CEA6"/>
+      <stop offset="100%" stop-color="#2BB673"/>
+    </linearGradient>
+  </defs>
+  <!-- 交接：两个箭头互转 -->
+  <circle cx="32" cy="32" r="26" fill="#EAF8F0" stroke="#2BB673" stroke-width="2.5"/>
+  <!-- 上箭头（向左转） -->
+  <path d="M44 24H22l6-6" fill="none" stroke="url(#bg)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 下箭头（向右转） -->
+  <path d="M20 40h22l-6 6" fill="none" stroke="#2BB673" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44" cy="24" r="3.2" fill="#2BB673"/>
+  <circle cx="20" cy="40" r="3.2" fill="#2BB673"/>
+</svg>

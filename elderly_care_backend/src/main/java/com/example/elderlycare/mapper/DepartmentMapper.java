@@ -1,0 +1,7 @@
+package com.example.elderlycare.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.example.elderlycare.entity.Department;
+
+public interface DepartmentMapper extends BaseMapper<Department> {
+}

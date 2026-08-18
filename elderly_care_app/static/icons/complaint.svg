@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35CEA6"/>
+      <stop offset="100%" stop-color="#2BB673"/>
+    </linearGradient>
+  </defs>
+  <!-- 对话气泡 -->
+  <path d="M10 18h40v28H22l-8 8v-8H10z" fill="#EAF8F0" stroke="#2BB673" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- 感叹号 -->
+  <circle cx="30" cy="30" r="8" fill="url(#bg)"/>
+  <text x="30" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">!</text>
+  <!-- 回复气泡 -->
+  <path d="M34 36h20v18H46l-5 5v-5h-7z" fill="#fff" stroke="#2BB673" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M40 43l2 2 4-4" fill="none" stroke="url(#bg)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

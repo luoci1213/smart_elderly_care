@@ -1,0 +1,21 @@
+# Maven 构建输出
+target/
+BOOT-INF/
+
+# 日志
+*.log
+mvn_build.log
+mvn_output.txt
+backend.log
+
+# IDE (IntelliJ)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 操作系统
+.DS_Store
+
+# 编译产物
+*.class

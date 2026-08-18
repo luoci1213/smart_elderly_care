@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35CEA6"/>
+      <stop offset="100%" stop-color="#2BB673"/>
+    </linearGradient>
+  </defs>
+  <!-- 药瓶 -->
+  <rect x="22" y="18" width="20" height="36" rx="4" fill="#EAF8F0" stroke="#2BB673" stroke-width="2.5"/>
+  <!-- 瓶盖 -->
+  <rect x="24" y="10" width="16" height="10" rx="2" fill="url(#bg)"/>
+  <!-- 瓶身标签 -->
+  <rect x="25" y="28" width="14" height="16" rx="2" fill="#fff" stroke="#2BB673" stroke-width="1.5"/>
+  <!-- 十字医疗标志 -->
+  <rect x="29" y="32" width="6" height="8" rx="1" fill="url(#bg)"/>
+  <!-- 药丸 -->
+  <ellipse cx="34" cy="58" rx="8" ry="4" fill="#2BB673" opacity="0.3"/>
+  <ellipse cx="30" cy="57" rx="4" ry="2.5" fill="url(#bg)"/>
+</svg>

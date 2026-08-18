@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智慧养老后台管理系统</title>
+    <style>
+      /* ===== 底层强制重置：所有容器必须撑满视口宽度 ===== */
+      html, body {
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow-x: hidden !important;
+      }
+      #app {
+        width: 100vw !important;
+        max-width: none !important;
+        min-width: 0 !important;
+      }
+      /* Element Plus 容器强制撑满 */
+      .el-container {
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+      }
+      .el-aside {
+        flex-shrink: 0 !important;
+      }
+      .el-main {
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        flex: 1 !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
